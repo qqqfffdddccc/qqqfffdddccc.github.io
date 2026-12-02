@@ -43,5 +43,24 @@
         "url": "https://vk.ru/ioasyncc"
       }
     ]
-  }
+  },
+  "releases": [
+    {
+      "title": "топи, вчера глубже",
+      "description": "Слушать:",
+      "links": [
+        {
+          "label": "VK",
+          "url": "https://vk.ru/music/playlist/-243912563_1_f4b8c2310be7fff4c0"
+        },
+        {
+          "label": "SoundCloud",
+          "url": "https://soundcloud.com/ioasyncc/topi-vchera-glubzhe"
+        }
+      ],
+      "slug": "topi-vchera-glubzhe",
+      "shortSlug": "topi",
+      "cover": "/media/_home/a7c5760f-40a3-4fb5-8db7-4317dd9de9e9.jpg"
+    }
+  ]
 }

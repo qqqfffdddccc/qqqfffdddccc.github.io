@@ -91,6 +91,28 @@
       }
     ]
   },
+  "/media/_home/a7c5760f-40a3-4fb5-8db7-4317dd9de9e9.jpg": {
+    "width": 2420,
+    "height": 2420,
+    "variants": [
+      {
+        "src": "/media/_home/_responsive/bc348f60331264abdaa4e5c8-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/media/_home/_responsive/bc348f60331264abdaa4e5c8-800.webp",
+        "width": 800
+      },
+      {
+        "src": "/media/_home/_responsive/bc348f60331264abdaa4e5c8-1440.webp",
+        "width": 1440
+      },
+      {
+        "src": "/media/_home/_responsive/bc348f60331264abdaa4e5c8-2400.webp",
+        "width": 2400
+      }
+    ]
+  },
   "/media/_home/3236178b-9b05-4e1f-bbf5-6cbade4d0c11.png": {
     "width": 500,
     "height": 500,
